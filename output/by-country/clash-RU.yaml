@@ -5,14 +5,26 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
-  server: 193.233.127.209
+  server: 194.87.45.100
   port: 443
   udp: true
-  type: hysteria2
-  password: b1490307-d693-4392-8f32-a3f7cc139202
-  sni: trendslate.nem-osh-rkp.net
-  skip-cert-verify: true
+  type: vless
+  uuid: ab92c3c2-8ffa-4818-a54b-d901b00e348b
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU
+    short-id: 6ba85179
+  servername: documentary-soundtrack-2022.poiskfilma.org
+  client-fingerprint: firefox
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
+- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   server: 145.249.109.248
   port: 443
   udp: true
@@ -25,14 +37,18 @@ proxies:
     short-id: 29455a3a790acbd0
   servername: mcsp.67resserv67.info
   client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
-  server: 130.49.189.158
-  port: 43558
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck=
 - name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
+  server: 194.26.229.207
+  port: 4100
+  udp: true
+  type: vless
+  uuid: 026ecbd6-2838-40f6-b530-d2c303c4f629
+  network: ws
+  ws-opts:
+    path: /v1
+    headers:
+      Host: live.ok.ru
+- name: 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
   server: 194.26.229.207
   port: 2200
   udp: true
@@ -43,15 +59,6 @@ proxies:
     path: /v1
     headers:
       Host: rzd.ru
-- name: 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
-  server: 194.26.229.207
-  port: 4100
-  udp: true
-  type: vless
-  uuid: 026ecbd6-2838-40f6-b530-d2c303c4f629
-  network: ws
-  ws-opts:
-    path: /v1
 - name: 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
   server: 201.51.12.98
   port: 443
@@ -65,102 +72,53 @@ proxies:
   grpc-opts:
     grpc-service-name: mobile.api.Event
 - name: 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
-  server: 136.148.83.70
-  port: 443
+  server: 103.88.243.142
+  port: 11592
   udp: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  servername: aszbk-ru-78dc.my-fade.cloud
-  skip-cert-verify: false
-  client-fingerprint: chrome
+  type: hysteria2
+  password: 41edb44c8e
+  sni: 103.88.243.142
+  skip-cert-verify: true
 - name: 🇷🇺 俄罗斯 (Russia) 08 - xiaohe
-  server: 136.148.83.70
+  server: xsru1.ddnsfree.com
   port: 443
   udp: true
   type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
+  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
   tls: true
-  servername: aszbk-ru-78dc.my-fade.cloud
+  servername: xsru1.ddnsfree.com
   skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-ru
 - name: 🇷🇺 俄罗斯 (Russia) 09 - xiaohe
-  server: 136.148.83.70
+  server: 72.56.4.84
   port: 443
   udp: true
   type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  servername: aszbk-ru-78dc.my-fade.cloud
-  skip-cert-verify: false
-  client-fingerprint: qq
-- name: 🇷🇺 俄罗斯 (Russia) 10 - xiaohe
-  server: 136.148.83.70
-  port: 443
-  udp: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  servername: aszbk-ru-78dc.my-fade.cloud
-  skip-cert-verify: false
-- name: 🇷🇺 俄罗斯 (Russia) 11 - xiaohe
-  server: 136.148.83.70
-  port: 443
-  udp: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  servername: aszbk-ru-78dc.my-fade.cloud
-  skip-cert-verify: false
-  client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 12 - xiaohe
-  server: 136.148.83.69
-  port: 443
-  udp: true
-  type: vless
-  uuid: 7dff1be7-b930-0001-a8ad-dc7850168215
-  tls: true
-  servername: szqbx-ru-77dc.my-fade.cloud
-  skip-cert-verify: false
-- name: 🇷🇺 俄罗斯 (Russia) 13 - xiaohe
-  server: xssite.webredirect.org
-  port: 443
-  udp: true
-  type: vless
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  tls: true
-  servername: xssite.webredirect.org
-  skip-cert-verify: false
-  client-fingerprint: random
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc-ru
-- name: 🇷🇺 俄罗斯 (Russia) 14 - xiaohe
-  server: 147.45.175.81
-  port: 443
-  udp: true
-  type: vless
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  tls: true
-  servername: xssite.webredirect.org
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc-ru
-- name: 🇷🇺 俄罗斯 (Russia) 15 - xiaohe
-  server: 159.194.229.179
-  port: 443
-  udp: true
-  type: vless
-  uuid: de541dcc-653b-42a9-9609-ce3646cb81d1
+  uuid: Fluffy_VPN-zKZUa4Ie
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno
-    short-id: '00000000'
-  servername: static.rutube.ru
-  client-fingerprint: safari
-- name: 🇷🇺 俄罗斯 (Russia) 16 - xiaohe
+    public-key: Im1i3eUtm7uDxUOA0rNWef9bILxsBvK_ElfejZTpQW0
+  servername: absolute-disaster.org
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 10 - xiaohe
+  server: 79.182.70.220
+  port: 443
+  udp: true
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  reality-opts:
+    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
+    short-id: 50a749f0eccb628c
+  servername: 15b171g.nl7.h1clayd.click
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 5b79e8a94241
+- name: 🇷🇺 俄罗斯 (Russia) 11 - xiaohe
   server: 83.141.70.167
   port: 443
   udp: true
@@ -172,8 +130,23 @@ proxies:
     public-key: rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY
     short-id: 8b8dd8a1c0c468d3
   servername: ch.primarymaster.online
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 17 - xiaohe
+  client-fingerprint: chrome
+- name: 🇷🇺 俄罗斯 (Russia) 12 - xiaohe
+  server: xinnusvpn.duckdns.org
+  port: 8443
+  udp: true
+  type: vless
+  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  tls: true
+  servername: xinnusvpn.duckdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /wsnl
+    headers:
+      Host: xinnusvpn.duckdns.org
+- name: 🇷🇺 俄罗斯 (Russia) 13 - xiaohe
   server: 212.233.90.78
   port: 443
   udp: true
@@ -185,22 +158,20 @@ proxies:
     public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
     short-id: 2c6df23e
   servername: birch-ledger.justext.space
-  client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 18 - xiaohe
-  server: 15b171g.nl7.h1clayd.click
+  client-fingerprint: edge
+- name: 🇷🇺 俄罗斯 (Russia) 14 - xiaohe
+  server: 212.233.90.78
   port: 443
   udp: true
   type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: 9548ef84-b54d-41dc-b17c-9da21d52ba82
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
-    short-id: 50a749f0eccb628c
-  servername: 15b171g.nl7.h1clayd.click
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 5b79e8a94241
+    public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
+    short-id: 2c6df23e
+  servername: birch-ledger.justext.space
+  client-fingerprint: safari
 proxy-groups:
 - name: PROXIES
   type: select
@@ -220,10 +191,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 12 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 13 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 14 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 15 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 16 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 17 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 18 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -243,9 +210,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 12 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 13 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 14 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 15 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 16 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 17 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 18 - xiaohe
 rules:
 - MATCH,PROXIES
