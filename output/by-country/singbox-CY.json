@@ -1,0 +1,78 @@
+{
+  "log": {
+    "level": "warn"
+  },
+  "outbounds": [
+    {
+      "type": "vless",
+      "tag": "🇨🇾 塞浦路斯 (Cyprus) 01 - xiaohe",
+      "server": "85d9e9g.pl17.hopnode.icu",
+      "server_port": 443,
+      "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
+      "tls": {
+        "enabled": true,
+        "server_name": "85d9e9g.pl17.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "ZT7jFrVK18lKfTYBoht7frfoK66Uqbt1Venu9wgLn1w",
+          "short_id": "5cbfeb6eeec6c9d0"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "df97e0be0d84"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇾 塞浦路斯 (Cyprus) 02 - xiaohe",
+      "server": "185.255.115.31",
+      "server_port": 443,
+      "uuid": "fa68695f-0b9a-444b-9c7a-654cdc44203d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "df1fa7t.fi6.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "ZekQDzATZuBXxxkszb01Z5Xy7Cmneyaf5e8LgWWmKi4",
+          "short_id": "371542a1abe2b9f7"
+        }
+      }
+    },
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇨🇾 塞浦路斯 (Cyprus) 01 - xiaohe",
+        "🇨🇾 塞浦路斯 (Cyprus) 02 - xiaohe"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇨🇾 塞浦路斯 (Cyprus) 01 - xiaohe",
+        "🇨🇾 塞浦路斯 (Cyprus) 02 - xiaohe"
+      ],
+      "url": "https://www.gstatic.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
