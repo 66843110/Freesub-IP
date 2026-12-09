@@ -16,7 +16,7 @@ proxies:
     headers:
       Host: d3saayob5cvi7l.cloudfront.net
 - name: 🇹🇭 泰国 (Thailand) 02 - xiaohe
-  server: 99.86.77.80
+  server: 99.86.77.14
   port: 80
   udp: true
   type: vless
