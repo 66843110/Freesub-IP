@@ -5,18 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - xiaohe
-  server: 168.113.128.68
-  port: 20107
+  server: 185.224.210.89
+  port: 443
   udp: true
   type: vless
-  uuid: 5f706982-432e-4f24-b2a9-0c25cd70a231
-  flow: xtls-rprx-vision
+  uuid: 9f8eb995-e392-41e8-94c4-ba8d84c96030
   tls: true
-  servername: giantbarrel.net
-  skip-cert-verify: false
-  client-fingerprint: firefox
+  reality-opts:
+    public-key: UU7hcNUwPvm1KMcQ3bo2zJKN1bL6UoQu8i3Rqk8zpCg
+    short-id: '31'
+  servername: google.com
+  client-fingerprint: chrome
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - xiaohe
-  server: 38.180.207.237
+  server: 176.108.255.7
   port: 443
   udp: true
   type: vless
@@ -24,48 +25,10 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: dtNbSE_g8j7maCUvjpFgaqn9X7040zWVorfne-0s418
+    public-key: if1tUCGOslh60ZU0LF1OxjdcN-PzifjL0AIg2DwA7WQ
     short-id: c47eebaddf019503
   servername: kz2.nfnpx.online
   client-fingerprint: firefox
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - xiaohe
-  server: 721a6718.nosok-top.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: 28e15f7b-2ea7-4bbd-b9b5-55e2a8bac11f
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: kh2TWmA1TNgVJcfLD8Ychy_M2xnrk8TNZl46h5Mvs0Y
-    short-id: 9c2378562188c3cb
-  servername: 721a6718.nosok-top.com
-  client-fingerprint: firefox
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - xiaohe
-  server: kz-ru.luma-node.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: 01df221c-7388-4c3c-b82f-3e885a00db7f
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: jwcL3BKPzpqMNh2NlzveL6eHztmlaOUDzZcLvbiI7U8
-    short-id: 019615fbd35ce7f5
-  servername: kz.luma-node.com
-  client-fingerprint: firefox
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - xiaohe
-  server: 38.107.234.57
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
-  tls: true
-  servername: 3h-kazakhstan1.09vpn.com
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless/
 proxy-groups:
 - name: PROXIES
   type: select
@@ -73,9 +36,6 @@ proxy-groups:
   - AUTO
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - xiaohe
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - xiaohe
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - xiaohe
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - xiaohe
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -83,8 +43,5 @@ proxy-groups:
   proxies:
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - xiaohe
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - xiaohe
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - xiaohe
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - xiaohe
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - xiaohe
 rules:
 - MATCH,PROXIES
