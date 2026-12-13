@@ -42,9 +42,22 @@ proxies:
   network: ws
   ws-opts:
     path: /vless
-    headers:
-      Host: 95.174.68.188
 - name: 🇦🇪 阿联酋 (UAE) 05 - xiaohe
+  server: 103.112.70.144
+  port: 38812
+  udp: true
+  type: vless
+  uuid: 77fe9ae4-4f51-407e-bfe5-26ea32988f98
+  tls: true
+  reality-opts:
+    public-key: OCIcRbrJ5Gp-N_gTIwU3q6obDrp3ziA9t5KPzUsTiSk
+    short-id: caf16a472b63e11b
+  servername: ae.jetstoreapp.ru
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 8b42df25bd3a
+- name: 🇦🇪 阿联酋 (UAE) 06 - xiaohe
   server: uae.unixzone.us
   port: 22573
   udp: true
@@ -53,17 +66,6 @@ proxies:
   network: ws
   ws-opts:
     path: /
-- name: 🇦🇪 阿联酋 (UAE) 06 - xiaohe
-  server: 151.241.19.44
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
