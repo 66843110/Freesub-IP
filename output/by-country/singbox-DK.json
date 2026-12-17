@@ -4,24 +4,16 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇩🇰 丹麦 (Denmark) 01 - xiaohe",
-      "server": "13.143.184.178",
-      "server_port": 443,
-      "uuid": "08af031d-a1a8-4e1c-be3b-f99c89d428b3",
-      "flow": "xtls-rprx-vision",
+      "server": "149.88.109.2",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "assets-sh-7.worlds-aii-agents.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "randomized"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "GnIV0KVHckubDw_zB4XSHByKPfH6sj_ojBmCYtF-KGk",
-          "short_id": "05c64cfb7602db7f"
-        }
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
