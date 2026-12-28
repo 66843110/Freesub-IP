@@ -4,39 +4,50 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🌐 其他地区 (Other) 01 - xiaohe",
-      "server": "104.16.0.1",
-      "server_port": 80,
-      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
-      "security": "auto",
+      "server": "104.25.244.43",
+      "server_port": 443,
+      "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
+      "tls": {
+        "enabled": true,
+        "server_name": "xx.jimobenpao.com",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ]
+      },
       "transport": {
         "type": "ws",
-        "path": "/ws",
+        "path": "/",
         "headers": {
-          "Host": "vmess.lbw666.dpdns.org"
+          "Host": "xx.jimobenpao.com"
         }
       }
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🌐 其他地区 (Other) 02 - xiaohe",
-      "server": "104.17.0.1",
-      "server_port": 80,
-      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
-      "security": "auto",
+      "server": "104.25.244.43",
+      "server_port": 443,
+      "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
+      "tls": {
+        "enabled": true,
+        "server_name": "xx.jimobenpao.com",
+        "insecure": false
+      },
       "transport": {
         "type": "ws",
-        "path": "/ws",
+        "path": "/",
         "headers": {
-          "Host": "vmess.lbw666.dpdns.org"
+          "Host": "xx.jimobenpao.com"
         }
       }
     },
     {
       "type": "vmess",
       "tag": "🌐 其他地区 (Other) 03 - xiaohe",
-      "server": "104.18.37.116",
+      "server": "104.26.0.1",
       "server_port": 8443,
       "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
       "security": "auto",
@@ -56,7 +67,7 @@
     {
       "type": "vmess",
       "tag": "🌐 其他地区 (Other) 04 - xiaohe",
-      "server": "104.18.37.116",
+      "server": "104.26.0.1",
       "server_port": 8443,
       "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
       "security": "auto",
@@ -76,7 +87,7 @@
     {
       "type": "vmess",
       "tag": "🌐 其他地区 (Other) 05 - xiaohe",
-      "server": "104.18.37.116",
+      "server": "104.17.77.77",
       "server_port": 8443,
       "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
       "security": "auto",
@@ -94,6 +105,89 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🌐 其他地区 (Other) 06 - xiaohe",
+      "server": "104.17.77.77",
+      "server_port": 8443,
+      "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "v2ray1.dozapp.xyz",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/lMnsZUN4/"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🌐 其他地区 (Other) 07 - xiaohe",
+      "server": "104.17.77.77",
+      "server_port": 8443,
+      "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "v2ray1.dozapp.xyz",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/lMnsZUN4/",
+        "headers": {
+          "Host": "v2ray1.dozapp.xyz"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🌐 其他地区 (Other) 08 - xiaohe",
+      "server": "104.17.0.1",
+      "server_port": 443,
+      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "vmess.lbw666.dpdns.org",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws",
+        "headers": {
+          "Host": "vmess.lbw666.dpdns.org"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🌐 其他地区 (Other) 09 - xiaohe",
+      "server": "172.67.161.104",
+      "server_port": 443,
+      "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
+      "tls": {
+        "enabled": true,
+        "server_name": "xx.jimobenpao.com",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "xx.jimobenpao.com"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -102,7 +196,11 @@
         "🌐 其他地区 (Other) 02 - xiaohe",
         "🌐 其他地区 (Other) 03 - xiaohe",
         "🌐 其他地区 (Other) 04 - xiaohe",
-        "🌐 其他地区 (Other) 05 - xiaohe"
+        "🌐 其他地区 (Other) 05 - xiaohe",
+        "🌐 其他地区 (Other) 06 - xiaohe",
+        "🌐 其他地区 (Other) 07 - xiaohe",
+        "🌐 其他地区 (Other) 08 - xiaohe",
+        "🌐 其他地区 (Other) 09 - xiaohe"
       ]
     },
     {
@@ -113,7 +211,11 @@
         "🌐 其他地区 (Other) 02 - xiaohe",
         "🌐 其他地区 (Other) 03 - xiaohe",
         "🌐 其他地区 (Other) 04 - xiaohe",
-        "🌐 其他地区 (Other) 05 - xiaohe"
+        "🌐 其他地区 (Other) 05 - xiaohe",
+        "🌐 其他地区 (Other) 06 - xiaohe",
+        "🌐 其他地区 (Other) 07 - xiaohe",
+        "🌐 其他地区 (Other) 08 - xiaohe",
+        "🌐 其他地区 (Other) 09 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
