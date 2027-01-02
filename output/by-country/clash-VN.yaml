@@ -24,7 +24,7 @@ proxies:
   servername: www.ubuntu.com
   client-fingerprint: chrome
 - name: 🇻🇳 越南 (Vietnam) 03 - xiaohe
-  server: 171.244.3.121
+  server: 171.244.3.5
   port: 19999
   udp: true
   type: ss
